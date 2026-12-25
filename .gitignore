@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.log
+*.tgz
+
+# Personal reference recordings must never be committed.
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.prompt.txt

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A pet fish speaks with a cloned local voice while a voice list shows reference recordings">
+  <rect x="14" y="14" width="612" height="272" rx="30" fill="#f4f8fe" stroke="#d4e2f5" stroke-width="2"/>
+  <circle cx="588" cy="62" r="48" fill="#e6f0ff"/>
+  <circle cx="72" cy="248" r="36" fill="#eaf3ff"/>
+
+  <path d="M80 58h170a22 22 0 0 1 22 22v30a22 22 0 0 1-22 22h-92l-26 26v-26H80a22 22 0 0 1-22-22V80a22 22 0 0 1 22-22Z" fill="#ffffff" stroke="#d4e2f5" stroke-width="2"/>
+  <g fill="none" stroke="#2f7de1" stroke-width="8" stroke-linecap="round">
+    <path d="M92 88v16"/>
+    <path d="M112 80v32"/>
+    <path d="M132 72v48"/>
+    <path d="M152 84v24"/>
+    <path d="M172 76v40"/>
+    <path d="M192 88v16"/>
+    <path d="M212 82v28"/>
+  </g>
+
+  <path d="M120 196L74 166v60Z" fill="#2f7de1"/>
+  <path d="M160 164c4-18 20-24 30-18-2 12-10 22-22 28Z" fill="#2f7de1"/>
+  <ellipse cx="164" cy="196" rx="58" ry="34" fill="#55a7ef"/>
+  <path d="M128 208c18 12 48 14 68 4" fill="none" stroke="#bfdbfe" stroke-width="5" stroke-linecap="round"/>
+  <path d="M182 178c-4 10-4 26 2 34" fill="none" stroke="#2f7de1" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="198" cy="186" r="9" fill="#ffffff"/>
+  <circle cx="201" cy="186" r="4.5" fill="#17324f"/>
+  <path d="M208 204c6 4 14 4 20 0" fill="none" stroke="#1e4976" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="none" stroke="#7db9f5" stroke-width="5" stroke-linecap="round">
+    <path d="M242 184c10 6 10 18 0 24"/>
+    <path d="M260 174c18 12 18 32 0 44"/>
+  </g>
+
+  <rect x="350" y="58" width="238" height="184" rx="24" fill="#ffffff" stroke="#d4e2f5" stroke-width="2"/>
+
+  <rect x="366" y="76" width="206" height="44" rx="14" fill="#eef5ff"/>
+  <circle cx="390" cy="98" r="14" fill="#bfdbfe"/>
+  <g fill="none" stroke="#2f7de1" stroke-width="3" stroke-linecap="round">
+    <path d="M384 94v8"/>
+    <path d="M390 90v16"/>
+    <path d="M396 94v8"/>
+  </g>
+  <g fill="none" stroke="#7db9f5" stroke-width="5" stroke-linecap="round">
+    <path d="M420 92v12"/>
+    <path d="M436 86v24"/>
+    <path d="M452 80v36"/>
+    <path d="M468 88v20"/>
+    <path d="M484 84v28"/>
+    <path d="M500 92v12"/>
+    <path d="M516 86v24"/>
+    <path d="M532 94v8"/>
+  </g>
+
+  <rect x="366" y="130" width="206" height="44" rx="14" fill="#e3efff" stroke="#2f7de1" stroke-width="2"/>
+  <circle cx="390" cy="152" r="14" fill="#2f7de1"/>
+  <path d="M386 146l11 6-11 6Z" fill="#ffffff"/>
+  <g fill="none" stroke="#2f7de1" stroke-width="5" stroke-linecap="round">
+    <path d="M420 146v12"/>
+    <path d="M436 140v24"/>
+    <path d="M452 134v36"/>
+    <path d="M468 142v20"/>
+    <path d="M484 138v28"/>
+    <path d="M500 146v12"/>
+    <path d="M516 140v24"/>
+    <path d="M532 148v8"/>
+  </g>
+  <circle cx="554" cy="152" r="8" fill="#2f7de1"/>
+  <path d="M550 152l3 3 5-6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="366" y="184" width="206" height="44" rx="14" fill="#eef5ff"/>
+  <circle cx="390" cy="206" r="14" fill="#93c5fd"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round">
+    <path d="M384 202v8"/>
+    <path d="M390 198v16"/>
+    <path d="M396 202v8"/>
+  </g>
+  <g fill="none" stroke="#7db9f5" stroke-width="5" stroke-linecap="round">
+    <path d="M420 200v12"/>
+    <path d="M436 194v24"/>
+    <path d="M452 188v36"/>
+    <path d="M468 196v20"/>
+    <path d="M484 192v28"/>
+    <path d="M500 200v12"/>
+    <path d="M516 194v24"/>
+    <path d="M532 202v8"/>
+  </g>
+</svg>

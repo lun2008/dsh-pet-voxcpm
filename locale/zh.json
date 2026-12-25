@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "VoxCPM 本地音色",
+    "description": "把本机 VoxCPM 声音克隆接入 dsh-pet 语音播报，在用户目录中放入参考音频即可生成自己的音色。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

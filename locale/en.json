@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "VoxCPM local voices",
+    "description": "Adds local VoxCPM voice cloning to dsh-pet speech. Drop reference recordings into your user directory to create your own voices.",
+    "detail": "docs/DETAIL.md"
+  }
+}
