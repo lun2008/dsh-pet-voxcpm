@@ -9,7 +9,7 @@
 本目录已经完成 `git init`、首次提交和 `v1.2.0` 标签，并已把 `origin` 设为 `https://github.com/lun2008/dsh-pet-voxcpm.git`。仓库创建后推送：
 
 ```sh
-cd /Users/zhangzilun/Documents/deepseek-harness/default-workspace/dsh-pet-voxcpm
+cd /path/to/dsh-pet-voxcpm
 git push -u origin main --tags
 ```
 
