@@ -1,6 +1,6 @@
 {
   "name": "dsh-pet-voxcpm",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Use local VoxCPM voice cloning as a voice provider for the dsh-pet desktop pet in DeepSeek Harness.",
   "license": "MIT",
   "repository": {
@@ -15,17 +15,31 @@
   "main": "index.js",
   "exports": {
     ".": "./index.js",
+    "./media-import": "./media-import.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
+    "tts-text.js",
+    "tts-rules.js",
+    "catalog.js",
+    "voice-library.js",
+    "media-import.js",
     "worker.py",
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "docs",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "docs/preview.svg",
     "README.md",
+    "INSTALL-GUIDE.md",
+    "UPGRADE.md",
+    "ROLLBACK-GUIDE.md",
+    "CHANGELOG.md",
+    "WINDOWS-COMPATIBILITY.md",
+    "VOICE-LIBRARY.md",
     "LICENSE",
     "THIRD-PARTY-NOTICES.md"
   ],
@@ -44,6 +58,9 @@
     }
   },
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "test": "node --check index.js && node --check media-import.js && node --check catalog.js && node --check voice-library.js && node --check tts-text.js && node --check tts-rules.js && node --test test/plugin.test.js test/platform.test.js test/media-local.test.js test/media-import.test.js test/voice-library.test.js test/library-busy.test.js test/voice-cache.test.js test/tts-processor.test.js test/tts-integration.test.js"
   }
 }
